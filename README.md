@@ -4,17 +4,17 @@ A Material 3 Flutter quiz application for AI engineers covering LLM fundamentals
 
 For detailed system diagrams, state machines, sequence flows, storage schemas, and full feature documentation, see [ARCHITECTURE.md](./ARCHITECTURE.md).
 
-## Screenshots (Android & iOS)
+## Screenshots (Android)
 
-All screenshots below were captured in **portrait mode** across identical screens on the Android Emulator (`sdk gphone16k arm64`) and iOS Simulator (`iPhone 18 Pro`):
+All screenshots below were captured in **portrait mode** on the Android Emulator (`sdk gphone16k arm64`):
 
-| Screen | Android | iOS |
-| :--- | :---: | :---: |
-| **1. Home Overview & Profile** | <img src="screenshots/android/01_home_overview.png" width="240" alt="Android Home Overview" /> | <img src="screenshots/ios/01_home_overview.png" width="240" alt="iOS Home Overview" /> |
-| **2. Active Quiz Question** | <img src="screenshots/android/02_quiz_question.png" width="240" alt="Android Quiz Question" /> | <img src="screenshots/ios/02_quiz_question.png" width="240" alt="iOS Quiz Question" /> |
-| **3. Instant Feedback & Explanation** | <img src="screenshots/android/03_quiz_feedback.png" width="240" alt="Android Quiz Feedback" /> | <img src="screenshots/ios/03_quiz_feedback.png" width="240" alt="iOS Quiz Feedback" /> |
-| **4. Quiz Results & Missed Review** | <img src="screenshots/android/04_quiz_results.png" width="240" alt="Android Quiz Results" /> | <img src="screenshots/ios/04_quiz_results.png" width="240" alt="iOS Quiz Results" /> |
-| **5. Progress & Score Trend** | <img src="screenshots/android/05_progress_history.png" width="240" alt="Android Progress History" /> | <img src="screenshots/ios/05_progress_history.png" width="240" alt="iOS Progress History" /> |
+| Screen | Preview |
+| :--- | :---: |
+| **1. Home Overview & Profile** | <img src="screenshots/android/01_home_overview.png" width="240" alt="Android Home Overview" /> |
+| **2. Active Quiz Question** | <img src="screenshots/android/02_quiz_question.png" width="240" alt="Android Quiz Question" /> |
+| **3. Instant Feedback & Explanation** | <img src="screenshots/android/03_quiz_feedback.png" width="240" alt="Android Quiz Feedback" /> |
+| **4. Quiz Results & Missed Review** | <img src="screenshots/android/04_quiz_results.png" width="240" alt="Android Quiz Results" /> |
+| **5. Progress & Score Trend** | <img src="screenshots/android/05_progress_history.png" width="240" alt="Android Progress History" /> |
 
 ## Features
 
