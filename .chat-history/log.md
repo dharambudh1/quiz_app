@@ -53,3 +53,8 @@
 - user_prompt: "Let's keep android only, in readme.md preview. / Let's keep android's screenshots only, inside readme.md preview."
 - assistant_response_summary: "Updated README.md Screenshots section to display only the 5 portrait Android screenshots (01_home_overview.png through 05_progress_history.png) while preserving screenshots/ios/ in the repository, then committed and pushed to origin/main."
 - files_affected: "README.md"
+---
+- timestamp: "2026-12-11T20:26:38+05:30"
+- user_prompt: "We've mentioned Application Architecture & Complete Flow Guide inside ARCHITECTURE.md, actually we need those things in readme.md along with the screenshots."
+- assistant_response_summary: "Consolidated the full Application Architecture & Complete Flow Guide from ARCHITECTURE.md (Mermaid architecture, xychart-beta quiz breakdown, stateDiagram-v2 state machines, sequenceDiagrams, storage schema, ASCII scoring tiers, iOS ergonomics, 72-file modular inventory, trade-offs, and verification summary) directly into README.md alongside the 5 portrait Android screenshots, then committed and pushed to origin/main."
+- files_affected: "README.md"
