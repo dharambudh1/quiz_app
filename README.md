@@ -4,6 +4,16 @@ A Material 3 Flutter quiz application for AI engineers covering LLM fundamentals
 
 ---
 
+## Environment & SDK Versions
+
+| Tool | Version | `pubspec.yaml` Constraint |
+| :--- | :--- | :--- |
+| **Flutter** | `3.50.0` (`stable`) | `flutter: ^3.50.0` |
+| **Dart SDK** | `3.14.0` | `sdk: ^3.14.0` |
+| **DevTools** | `2.61.0` | — |
+
+---
+
 ## Screenshots (Android)
 
 All screenshots below were captured in **portrait mode** on the Android Emulator (`sdk gphone16k arm64`). (Additional iOS Simulator captures are stored under [`screenshots/ios/`](./screenshots/ios/).)

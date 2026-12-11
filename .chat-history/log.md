@@ -58,3 +58,8 @@
 - user_prompt: "We've mentioned Application Architecture & Complete Flow Guide inside ARCHITECTURE.md, actually we need those things in readme.md along with the screenshots."
 - assistant_response_summary: "Consolidated the full Application Architecture & Complete Flow Guide from ARCHITECTURE.md (Mermaid architecture, xychart-beta quiz breakdown, stateDiagram-v2 state machines, sequenceDiagrams, storage schema, ASCII scoring tiers, iOS ergonomics, 72-file modular inventory, trade-offs, and verification summary) directly into README.md alongside the 5 portrait Android screenshots, then committed and pushed to origin/main."
 - files_affected: "README.md"
+---
+- timestamp: "2026-12-11T21:22:55+05:30"
+- user_prompt: "Let's add Flutter Version information in pubspec and also mention the same in readme.md file and at last sync with the github."
+- assistant_response_summary: "Added flutter: ^3.50.0 constraint under environment in pubspec.yaml (matching installed Flutter 3.50.0 stable / Dart 3.14.0), added Environment & SDK Versions table in README.md (Flutter 3.50.0, Dart SDK 3.14.0, DevTools 2.61.0), verified with flutter pub get, flutter analyze (0 issues), and flutter test (24/24 passed), and synced changes to GitHub origin/main."
+- files_affected: "pubspec.yaml, pubspec.lock, README.md"
